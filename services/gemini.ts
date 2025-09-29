@@ -1,8 +1,14 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { WordAnalysis } from '../types';
 
+// Validate API key is available
+const apiKey = import.meta.env.VITE_API_KEY;
+if (!apiKey) {
+  throw new Error('VITE_API_KEY is not defined in environment variables');
+}
+
 // Initialize Google AI with the API key from environment variables
-const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });
+const ai = new GoogleGenAI({ apiKey });
 
 const model = 'gemini-2.5-flash';
 
