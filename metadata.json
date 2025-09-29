@@ -1,0 +1,5 @@
+{
+  "name": "English Text Reader",
+  "description": "An application that reads long English texts aloud with a natural, human-like voice. Paste your text, select a voice, and press play to listen.",
+  "requestFramePermissions": []
+}
